@@ -258,7 +258,7 @@ x
   </div>
 
   <div className="mt-6 flex items-center justify-between text-xs text-gray-400">
-    <span>© {new Date().getFullYear()} Etoh Maxwell</span>
+   <span>© 2026 Etoh Maxwell</span>
     <span>Built with Next.js & TypeScript</span>
   </div>
 </footer>
